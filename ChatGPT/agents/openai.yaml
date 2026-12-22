@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditoria de SEO"
+  short_description: "Audite projetos web e receba correções de SEO"
+  default_prompt: "Use $auditoria-seo para auditar este projeto web e apresentar correções com exemplos."
